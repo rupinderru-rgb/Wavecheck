@@ -1,1 +1,3 @@
 streamlit
+pandas
+py_vollib_vectorized
